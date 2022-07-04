@@ -5,7 +5,7 @@ COM 437
 Saint Leo University
 
 
-1.0	Introduction
+#1.0	Introduction
 1.1	Purpose
 
 The goal of this project is to provide an app that allows users to track crypto investments with live price updates through a UI on their phones. 
@@ -21,7 +21,7 @@ The goal of this project is to provide an app that allows users to track crypto 
 •	The testing will be done manually using a combination of white box and black box testing. 
 
 Request Overview
-2.0	Background Information
+##2.0	Background Information
 	
 	Type of Request: Development
 
@@ -40,7 +40,7 @@ Number	Major Feature	Level
 Security will be a priority in this system as we will be dealing with funds, stocks of value, and linked personal bank accounts.
 The security tool we will be using has not been identified yet.  
 
-3.0	Architecture and Design
+###3.0	Architecture and Design
 
 3.1 Usecase Diagram
    
@@ -57,7 +57,7 @@ This diagram is a visual representation of the object interactions arranged in t
 
 
 
-4.0 Testing Phase
+#####4.0 Testing Phase
 	4.1 Manual Testing
 
 •	First, tester observes all documents related to software, to select testing areas.
